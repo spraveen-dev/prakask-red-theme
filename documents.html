@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakash - Documents</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="mobile-header">
+        <div class="mobile-header-brand">
+            <i class="fas fa-fire"></i>
+            <h1>PRAKASH</h1>
+        </div>
+    </header>
+
+    <header class="desktop-header">
+        <div class="header-content">
+            <div class="header-brand">
+                <i class="fas fa-fire"></i>
+                <h1>PRAKASH</h1>
+            </div>
+            <div class="header-nav">
+                <a href="home.html" class="header-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="about.html" class="header-link">
+                    <i class="fas fa-user"></i>
+                    <span>About</span>
+                </a>
+                <a href="documents.html" class="header-link active">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Documents</span>
+                </a>
+                <a href="gallery.html" class="header-link">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+                <a href="feedback.html" class="header-link">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Feedback</span>
+                </a>
+                <a href="contact.html" class="header-link">
+                    <i class="fas fa-phone"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="header-social">
+                <a href="https://www.instagram.com/leave_it_8?igsh=MW04NnRwZTJvOTk2Zw==" target="_blank" class="header-social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <div class="nav-toggle" id="navToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    
+    <nav class="sidebar" id="sidebar">
+        <div class="nav-profile">
+            <img src="images/prakash.png" alt="Prakash">
+            <h3>Prakash</h3>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="documents.html" class="active"><i class="fas fa-file-alt"></i> Documents</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="feedback.html"><i class="fas fa-comment-dots"></i> Feedback</a></li>
+            <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+        </ul>
+        <div class="nav-footer">
+            <a href="https://www.instagram.com/leave_it_8?igsh=MW04NnRwZTJvOTk2Zw==" target="_blank" class="social-link">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </nav>
+    
+    <div class="main-content">
+        <section class="documents-section">
+            <div class="section-header">
+                <h1>DOCUMENTS</h1>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="upload-section">
+                <input type="file" id="fileUpload" hidden>
+                <button class="upload-btn" onclick="document.getElementById('fileUpload').click()">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <span>Upload Document</span>
+                </button>
+            </div>
+            
+            <div id="documentsGrid" class="documents-grid">
+                <div class="loading-message">
+                    <i class="fas fa-sync fa-spin"></i>
+                    <p>Loading documents...</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer class="footer footer-docs">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3><i class="fas fa-file-alt"></i> Documents Hub</h3>
+                <p>Your secure document storage powered by Dropbox</p>
+            </div>
+            <div class="footer-col">
+                <h4>Features</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i> Upload Files</li>
+                    <li><i class="fas fa-check"></i> Preview Docs</li>
+                    <li><i class="fas fa-check"></i> Quick Download</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Need Help?</h4>
+                <a href="contact.html" class="footer-btn"><i class="fas fa-question-circle"></i> Contact Support</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Prakash Portfolio</p>
+        </div>
+    </footer>
+    
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="previewContent"></div>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+    <script src="js/dropbox-auth.js"></script>
+    <script src="js/documents.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakash - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="mobile-header">
+        <div class="mobile-header-brand">
+            <i class="fas fa-fire"></i>
+            <h1>PRAKASH</h1>
+        </div>
+    </header>
+
+    <header class="desktop-header">
+        <div class="header-content">
+            <div class="header-brand">
+                <i class="fas fa-fire"></i>
+                <h1>PRAKASH</h1>
+            </div>
+            <div class="header-nav">
+                <a href="home.html" class="header-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="about.html" class="header-link">
+                    <i class="fas fa-user"></i>
+                    <span>About</span>
+                </a>
+                <a href="documents.html" class="header-link">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Documents</span>
+                </a>
+                <a href="gallery.html" class="header-link">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+                <a href="feedback.html" class="header-link">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Feedback</span>
+                </a>
+                <a href="contact.html" class="header-link active">
+                    <i class="fas fa-phone"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="header-social">
+                <a href="https://www.instagram.com/leave_it_8?igsh=MW04NnRwZTJvOTk2Zw==" target="_blank" class="header-social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <div class="nav-toggle" id="navToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    
+    <nav class="sidebar" id="sidebar">
+        <div class="nav-profile">
+            <img src="images/prakash.png" alt="Prakash">
+            <h3>Prakash</h3>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="documents.html"><i class="fas fa-file-alt"></i> Documents</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="feedback.html"><i class="fas fa-comment-dots"></i> Feedback</a></li>
+            <li><a href="contact.html" class="active"><i class="fas fa-phone"></i> Contact</a></li>
+        </ul>
+        <div class="nav-footer">
+            <a href="https://www.instagram.com/leave_it_8?igsh=MW04NnRwZTJvOTk2Zw==" target="_blank" class="social-link">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </nav>
+    
+    <div class="main-content">
+        <section class="contact-section">
+            <div class="section-header">
+                <h1>GET IN TOUCH</h1>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:prakashmangalakshmi143@gmail.com">prakashmangalakshmi143@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <a href="tel:+916385233586">+91 63852 33586</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h3>Instagram</h3>
+                            <a href="https://www.instagram.com/leave_it_8?igsh=MW04NnRwZTJvOTk2Zw==" target="_blank">@leave_it_8</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h2>Send a Message</h2>
+                    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <i class="fas fa-tag"></i>
+                            <input type="text" name="subject" placeholder="Subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <i class="fas fa-comment"></i>
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <div id="contactStatus" class="status-message"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer class="footer footer-contact">
+        <div class="footer-contact-info">
+            <div class="contact-block">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h4>Location</h4>
+                    <p>Available Online</p>
+                </div>
+            </div>
+            <div class="contact-block">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h4>Response Time</h4>
+                    <p>Within 24 Hours</p>
+                </div>
+            </div>
+            <div class="contact-block">
+                <i class="fas fa-handshake"></i>
+                <div>
+                    <h4>Let's Collaborate</h4>
+                    <p>Open to Projects</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Get in Touch &copy; 2025 Prakash</p>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
